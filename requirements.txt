@@ -1,29 +1,26 @@
+# Streamlit App
+streamlit==1.33.0
+
 # Core scientific stack
-pandas
-numpy
+pandas==2.2.3
+numpy==1.26.4
 
 # Machine Learning
-scikit-learn==1.7.2
-joblib
+scikit-learn==1.4.2
+joblib==1.4.2
+xgboost==2.1.1
 
-# Streamlit App
-streamlit
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
 
-# Visualization (for notebooks)
-matplotlib
-seaborn
+# Jupyter (optional – for EDA only)
+jupyterlab==4.2.5
+notebook==7.2.2
 
-# Jupyter (optional but recommended for your cleaning/EDA notebooks)
-jupyterlab
-notebook
+# Config / utilities
+pyyaml==6.0.2
 
-# Prevent certain dependency conflicts
-pyyaml
-
-
-tensorflow
-
-SQLAlchemy
-PyMySQL
-xgboost
+# Deep Learning
+tensorflow==2.15.1
 
